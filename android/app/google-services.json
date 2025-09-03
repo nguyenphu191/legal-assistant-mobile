@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "564284504937",
+    "project_id": "legal-d147d",
+    "storage_bucket": "legal-d147d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564284504937:android:71eac4824ed77113051bf8",
+        "android_client_info": {
+          "package_name": "com.example.legal_assistant_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "564284504937-hr7tff5eh3jak7fjem3uo1h67b28as5t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJBqyrmuoUd8pCvYGakI0Y3H5TTIfdSs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "564284504937-hr7tff5eh3jak7fjem3uo1h67b28as5t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
